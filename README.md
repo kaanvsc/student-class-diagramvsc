@@ -50,3 +50,8 @@ classDiagram
 javac *.java
 java Main
 ```
+
+## Tests
+- `StudentTest.java`: JUnit 5 test cases for the `Student` class (enroll, drop, setGrade, calculateGPA)
+- Requires JUnit 5 to run (it cannot be compiled with plain `javac *.java`)
+- Three tests are marked `@Disabled` because they document known defects (no grade range validation, `enroll(null)`, no `equals()` in `Course`)
